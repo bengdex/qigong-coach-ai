@@ -289,12 +289,12 @@ function render(){
  el('loopReport').hidden=!wholeResult;
  if(wholeResult){
   const {score,passed,items,complete}=wholeResult;
-  el('loopScore').textContent=score===null?'暫不給分｜影像證據不足':score+'／100 分｜'+passed+'／'+items.length+' 項達標';
+  el('loopScore').textContent=(mode==='demo'?'模擬結果｜':'')+(score===null?'暫不給分｜影像證據不足':score+'／100 分｜'+passed+'／'+items.length+' 項達標');
   el('loopCoverage').textContent=complete?'完整順序：側平舉 → 上插 → 回落。分數是本輪驗收項目達標比例，不是全功法相似度。':'未確認完整順序：請拍到側平舉、上插和回落。';
   const ul=el('loopBreakdown');ul.replaceChildren();
   for(const {d,m,pass} of items){
    const li=document.createElement('li');
-   li.textContent=d.name+'｜'+(pass===null?'看不清':pass?'達標':'未達標')+(m?.n>=3&&Number.isFinite(m.t)?'｜原片 '+m.t.toFixed(1)+' 秒':'');
+   li.textContent=d.name+'｜'+(pass===null?'看不清':pass?'達標':'未達標')+(m?.n>=3&&Number.isFinite(m.t)?(mode==='demo'?'｜模擬時間 ':'｜原片 ')+m.t.toFixed(1)+' 秒':'');
    if(wholeUrl&&m?.n>=3&&Number.isFinite(m.t))button(li,'回看整段時間點',()=>measured(m.t,wholeUrl));
    ul.append(li);
   }
@@ -347,7 +347,7 @@ function finish(m,complete,url,trip=null){
   finalState='整段未完全通過：先回到「'+fail.d.name+'」複查。原整式成績保留供回看。';
   msg.textContent=finalState;render();return;
  }
- finalState='整式複查通過：本輪項目能一起做到。只代表可見外形符合本頁試作規則。';
+ finalState=mode==='demo'?'模擬整式複查通過：此結果是示範資料，並非真實影片評分。':'整式複查通過：本輪項目能一起做到。只代表可見外形符合本頁試作規則。';
  msg.textContent=finalState;render();
 }
 el('loopWholeDemo').onclick=()=>{finish({feet:{value:.79,n:5,t:3},level:{value:.06,n:6,t:3.3},reach:{value:.07,n:5,t:6.4}},true,null,trialTri());startTri();};
@@ -1085,7 +1085,7 @@ const characters={"斜":"斜","臂":"臂","髖":"髋","療":"疗","攝":"摄","�
 Object.assign(characters,{"鳳":"凤","轉":"转","環":"环","腕":"腕","繞":"绕","銜":"衔","勢":"势","陣":"阵","擋":"挡","練":"练","際":"际","較":"较","觀":"观","異":"异"});
 Object.assign(characters,{"頓":"顿","飲":"饮","舉":"举","擊":"击","聲":"声","響":"响","斷":"断","較":"较","離":"离","腳":"脚","兩":"两"});
 Object.assign(characters,{"預":"预","備":"备","準":"准","編":"编","號":"号","與":"与","這":"这","參":"参","獨":"独","結":"结","雙":"双","數":"数","對":"对","複":"复","驗":"验","後":"后","計":"计","開":"开","攝":"摄","動":"动","靜":"静","體":"体","擇":"择","間":"间","暫":"暂"});
-Object.assign(characters,{"製":"制","離":"离","靜":"静","頸":"颈","腳":"脚","視":"视","擬":"拟","垂":"垂","網":"网","絡":"络","進":"进","動":"动","階":"阶","圖":"图","錄":"录","勁":"劲","線":"线","開":"开","足":"足","體":"体","單":"单","併":"并","並":"并","對":"对","暫":"暂","讀":"读","載":"载","實":"实","來":"来"});const pairs=Object.keys(phrases).sort((a,b)=>b.length-a.length);
+Object.assign(characters,{"製":"制","離":"离","靜":"静","頸":"颈","腳":"脚","視":"视","擬":"拟","垂":"垂","網":"网","絡":"络","進":"进","動":"动","階":"阶","圖":"图","錄":"录","勁":"劲","線":"线","開":"开","足":"足","體":"体","單":"单","併":"并","並":"并","對":"对","暫":"暂","讀":"读","載":"载","實":"实","來":"来"});Object.assign(characters,{"養":"养","權":"权","佈":"布","準":"准"});const pairs=Object.keys(phrases).sort((a,b)=>b.length-a.length);
 const bucket=new WeakMap(), attrs=new WeakMap();
 const props=['aria-label','alt','title','placeholder'];
 const b1=document.getElementById('langTraditional'), b2=document.getElementById('langSimple');
