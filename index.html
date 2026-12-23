@@ -1,0 +1,1176 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qigong Coach AI｜八部金剛功</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#202e2b;font:16px/1.5 system-ui,sans-serif}main{max-width:670px;margin:auto;padding:13px}h1{font-size:26px;margin:0 0 7px}h2{font-size:18px;margin:0}p{margin:4px 0;color:#475852}.k{color:#075e53;font-weight:700;font-size:13px}.card{margin-top:8px;border:1px solid #d6dcd0;background:#fffdf6;border-radius:12px;padding:10px 12px}.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:8px}.verdict{font-weight:700;margin:3px 0;color:#34584f}.done{color:#075e53}button{padding:8px 9px;background:#eff2e7;color:#153c33;border:1px solid #aab8a6;border-radius:7px;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer}button:disabled{color:#637267;background:#f4f3ee;opacity:.68}button:focus-visible{outline:2px solid #2d6153;outline-offset:2px}.head{display:flex;align-items:end;justify-content:space-between;gap:5px}.head button{font-size:12px}.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:clamp(11px,3.4vw,15px);font-weight:700;gap:4px;margin:8px 0 4px}.legend a{color:inherit}.gif{display:block;width:100%;border-radius:6px}.score{color:#075e53;font-size:21px;font-weight:800}small{color:#506158}.minor{font-size:14px}.card[hidden], [hidden]{display:none!important}
+[hidden]{display:none!important}.startgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}.clip{min-width:0}.clip h3{font-size:15px;margin:0 0 4px}.shot{aspect-ratio:16/10;background:#24342f;border-radius:6px;overflow:hidden;display:grid;place-items:center}.shot img,.shot iframe,.shot video{width:100%;height:100%;object-fit:contain;display:block;border:0;min-width:0}.clip button{margin:5px 1px 3px 0;padding:5px;font-size:12px;white-space:normal}.clip a{font-size:12px;color:#075e53}.clip input{width:100%;display:block;font-size:12px}.frontBtns button{margin:4px 0}.startgrid canvas{width:100%;height:auto;background:#eeeede;border-radius:6px}.twoLabels{grid-template-columns:repeat(2,minmax(0,1fr))}.opening{margin-bottom:12px}#lessonTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 13px}#lessonTabs button{min-height:40px;padding:6px 3px;text-align:center;font-weight:650}#lessonTabs button[aria-selected=true]{color:white;background:#075e53;border-color:#075e53}.next h1{padding-top:6px}.laterButtons{margin:12px 0}.laterButtons a{color:#075e53}#laterPlayer iframe{border:0;border-radius:7px;width:100%;aspect-ratio:16/9}#langToggle{display:flex;justify-content:flex-end;align-items:center;gap:4px;margin-bottom:7px;color:#52665d}#langToggle button{min-width:40px;padding:4px 8px}#langToggle button[aria-pressed=true]{color:#fff;background:#075e53;border-color:#075e53}.triGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.triGrid h3{font-size:13px}.triGrid svg,#loopPlayer{width:100%;height:auto}.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}#recheck label{display:block}#recheck input{max-width:100%}#recheck details{margin:10px 0}#recheck{margin-top:10px}.triGrid .stat{font-size:12px}#secondLesson video{width:100%;max-height:240px;background:#253530}#secondLesson input{display:block;max-width:100%}.secSkeleton svg{width:100%;max-height:135px}#secondCards h3{margin:0 0 4px}#secondLesson label{display:block;margin:4px 0}</style></head><body><main><section class="card" aria-label="版本資訊"><h1>Qigong Coach AI｜AI 養生功教練</h1><p><strong>v0.1 公開試用版</strong>｜預備、八式、收功。第一式提供本機姿態量測試作；第二至第八式為模型流程示意，非真實動作辨識結果。勿以模擬分數評定練習品質。</p><p>本機影片由瀏覽器處理；模型需由外部 CDN 載入，第三方示範由原平台播放。動作評估尚未經真人或老師校準。</p></section><div id="langToggle" role="group" aria-label="繁體／簡體中文" data-i18n-skip><button type="button" id="langTraditional" aria-label="繁體中文" aria-pressed="true">繁</button><span aria-hidden="true">／</span><button type="button" id="langSimple" aria-label="简体中文" aria-pressed="false">簡</button></div><section id="openingReference" class="card" aria-labelledby="openingTitle">
+<p class="minor">全套順序：預備式 → 第一至第八式 → 收功式。八式編號不變。</p>
+<h2 id="openingTitle">預備式（準備式）｜八式之前</h2>
+<p>先看原片的起始站姿與手的位置。這一段只供對照，不加入拍片複驗或計分。</p>
+<a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=1" target="_blank" rel="noopener">看預備式原片（B 站第 1 分集，9 秒）</a>　<a href="#closingReference">跳到收功式</a>
+<div class="bookdemo" id="openingDemo">
+<p class="minor">自製動作階段示意，依《圖解八部金剛功》（張至順道長演示）整理；不是原片抽取骨架或實際速度。不判掌心方向、內勁與呼吸。</p>
+<svg viewBox="0 0 300 250" role="img" aria-label="自製動作階段示意" width="100%" style="max-height:250px;background:#eef4ed;border-radius:8px"><line x1="68" y1="230" x2="232" y2="230" stroke="#c6d4c9" stroke-dasharray="5 4"/><circle cx="150" cy="39" r="17" fill="#fff" stroke="#355e54" stroke-width="4"/><path d="M150 56 L150 66 M120 70 L180 70 M150 66 L150 149 M131 149 L169 149" fill="none" stroke="#355e54" stroke-width="5" stroke-linecap="round"/><path class="leftArm" fill="none" stroke="#248773" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="rightArm" fill="none" stroke="#ce8c31" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="legs" fill="none" stroke="#355e54" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<p class="phase" aria-live="polite"></p><div class="democontrol"><button type="button" class="play">播放示意</button> <button type="button" class="pause">暫停</button> <button type="button" class="reset">重播</button><input type="range" min="0" max="300" value="0" aria-label="示意進度" class="seek" style="width:100%"></div>
+<p><button type="button" class="embed">在本頁載入原片</button> <a href="https://www.changshougong.com/book.php?file=%E5%9B%BE%E8%A7%A3%E5%85%AB%E9%83%A8%E9%87%91%E5%88%9A%E5%8A%9F.pdf" target="_blank" rel="noopener">圖解來源</a></p><p class="minor">原片由 B 站播放器提供；若網路或平台限制播放，仍可觀看上方離線示意。</p><div class="embedslot"></div></div></section>
+<nav aria-label="八式切換"><div id="lessonTabs" role="tablist" aria-label="選擇金剛功招式"><button id="lesson1" type="button" role="tab" aria-controls="firstLesson" aria-selected="true" tabindex="0">第一式</button><button id="lesson2" type="button" role="tab" aria-controls="laterLesson" aria-selected="false" tabindex="-1">第二式</button><button id="lesson3" type="button" role="tab" aria-controls="thirdLesson" aria-selected="false" tabindex="-1">第三式</button><button id="lesson4" type="button" role="tab" aria-controls="fourthLesson" aria-selected="false" tabindex="-1">第四式</button><button id="lesson5" type="button" role="tab" aria-controls="laterLesson" aria-selected="false" tabindex="-1">第五式</button><button id="lesson6" type="button" role="tab" aria-controls="laterLesson" aria-selected="false" tabindex="-1">第六式</button><button id="lesson7" type="button" role="tab" aria-controls="laterLesson" aria-selected="false" tabindex="-1">第七式</button><button id="lesson8" type="button" role="tab" aria-controls="laterLesson" aria-selected="false" tabindex="-1">第八式</button></div></nav><div id="firstLesson" role="tabpanel" aria-labelledby="lesson1">
+<div class="head"><div><div class="k">第一式｜雙手插頂利三焦</div><h1>完整跟練案例</h1></div><button id="reset" type="button">重跑案例</button></div>
+<p class="minor">可直接試玩模擬案例；選右欄本機影片後，可用實際量測複驗。</p>
+<section class="card opening" id="opening" aria-label="第一次練習">
+<h2>開始｜道長示範與第一次練習</h2>
+<div class="startgrid">
+<div class="clip"><h3>左｜張至順道長</h3><div class="shot" id="slotA"><img id="thumbA" alt="道長原片待載入" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIj48cmVjdCB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzI0MzQyZiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjEwMCIgcj0iMzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q1ZTVkOSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE1MCA4MGwzMCAyMC0zMCAyMHoiIGZpbGw9IiNkNWU1ZDkiLz48L3N2Zz4="><video hidden id="videoA" controls playsinline preload="metadata" aria-label="自己的參考影片"></video></div><button id="onlineA" type="button">載入示範影片</button><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=2&amp;t=20" target="_blank" rel="noopener">開原片</a><label for="fileA"><small>也可選參考影片</small></label><input id="fileA" type="file" accept="video/*"></div>
+<div class="clip"><h3>右｜第一次練習</h3><div class="shot" id="slotB"><img id="thumbB" alt="首次練習影片待載入" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjAwIj48cmVjdCB3aWR0aD0iMzIwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iIzI0MzQyZiIvPjxjaXJjbGUgY3g9IjE2MCIgY3k9IjEwMCIgcj0iMzUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Q1ZTVkOSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTE1MCA4MGwzMCAyMC0zMCAyMHoiIGZpbGw9IiNkNWU1ZDkiLz48L3N2Zz4="><video hidden id="videoB" controls playsinline preload="metadata" aria-label="第一次練習影片"></video></div><button id="onlineB" type="button">載入示範影片</button><a href="https://www.bilibili.com/video/BV1ij411E7Je/?t=20" target="_blank" rel="noopener">開原片</a><label for="fileB"><small>或上傳自己的影片</small></label><input id="fileB" type="file" accept="video/*"></div>
+</div>
+<h2>兩組骨架同步播放</h2>
+<div id="dualDemo"><div class="legend twoLabels"><span>道長示範</span><span>第一次練習樣本</span></div><img class="gif" alt="兩組骨架示範動畫（非實際評估）" src="data:image/gif;base64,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"></div>
+<div id="dualActual" class="startgrid" hidden><div><canvas width="210" height="165" id="poseA" aria-label="參考影片骨架"></canvas><small id="poseInfoA"></small></div><div><canvas width="210" height="165" id="poseB" aria-label="練習影片骨架"></canvas><small id="poseInfoB"></small></div></div>
+<div class="frontBtns"><button id="playLocal" type="button" disabled>同步播放兩支本機影片</button> <button id="drawLocal" type="button" disabled>顯示我的骨架</button></div>
+<p id="frontStatus" class="minor" role="status">預載雙骨架可離線播；B 站原片需連網。自己的影片留在本機，下方可選擇模擬或實際量測。</p>
+</section>
+<section id="recheck" class="loop"><h2>一次只改一個點</h2>
+<p>先選右欄影片，再逐項重拍。全過後重拍整式。</p>
+<div class="tabs"><button id="loopDemo" type="button">載入示範（模擬）</button><button id="loopVideo" type="button" disabled>分析右欄影片</button></div>
+<p id="loopStatus" role="status" aria-live="polite">可試玩模擬流程；真影片請選右欄本機檔案。</p>
+<label id="loopFirstWrap" hidden>選擇第一次完整練習<input id="loopFirst" type="file" accept="video/*"></label>
+<div id="loopCards"></div>
+
+<article id="loopFinal" class="card loop-card" aria-labelledby="loopFinalTitle"><h3 id="loopFinalTitle">最後驗收｜整式影片</h3><p id="loopFinalMsg">先完成逐項練習，才可上傳完整影片並重新評分。</p><button id="loopWholeOpen" type="button" disabled aria-describedby="loopFinalMsg">上傳完整影片</button><input id="loopWhole" type="file" accept="video/*" hidden aria-label="上傳完整影片檔案"><button id="loopWholeDemo" type="button" hidden>模擬驗收</button></article><article id="loopReport" class="card loop-card" hidden aria-live="polite"><h3>整式影片評分</h3><p id="loopScore" class="scoreline"></p><p id="loopCoverage"></p><ul id="loopBreakdown" class="rows"></ul></article>
+<article id="triCompare" class="card loop-card" hidden>
+<h3>三方骨架｜改前、改後、示範</h3>
+<p id="triNote" class="muted"></p>
+<div class="tabs"><button id="triPlay" type="button">▶ 同步播放三組骨架</button><button id="triStop" type="button">暫停</button></div>
+<div class="tabs" id="triPhases" role="group" aria-label="三方骨架動作階段"><button type="button">側平舉</button><button type="button">上插到頂</button><button type="button">分手回落</button></div>
+<div class="triGrid">
+<div><h3 class="a">張至順道長示範</h3><div id="triSvg0" class="frame"></div><p id="triTime0" class="stat"></p><a id="triSource" href="https://www.youtube.com/watch?v=Ayz3r7RlWkE" target="_blank" rel="noopener">回看示範</a></div>
+<div><h3 id="triTitle1">第一次練習</h3><div id="triSvg1" class="frame"></div><p id="triTime1" class="stat"></p><button id="triBack1" type="button">回看第一次</button></div>
+<div><h3 id="triTitle2" class="b">第二次完整練習</h3><div id="triSvg2" class="frame"></div><p id="triTime2" class="stat"></p><button id="triBack2" type="button">回看第二次</button></div>
+</div>
+</article>
+
+<div id="loopReview" hidden><h3>回看練習原片</h3><video id="loopPlayer" controls playsinline preload="metadata" aria-label="練習原片回看"></video></div>
+<details><summary>評分怎麼算？</summary><p>這版用 MediaPipe 取點，只量正面、全身在畫面中可辨識的階段。站距除肩寬，腕部高度差除以軀幹長，只比同一階段；不評速度、呼吸或內勁。參考值來自本頁道長示範的預覽影格，容差是<strong>試作門檻</strong>，不是老師校準的合格標準。缺關鍵階段或點看不清時不判已達標。程式不能可靠辨認手機是否換機位，前後請自行維持同一角度。影片留在本機；首次真實評分需連網載入模型，模擬流程可離線。</p></details></section>
+
+
+<noscript><p>目前預覽沒有執行互動腳本。請下載這份 HTML，再用 Chrome 開啟。</p></noscript>
+</div><section id="secondLesson" role="tabpanel" aria-labelledby="lesson2" hidden>
+<div class="head"><div><div class="k">第二式</div><h1>手足前後固腎腰</h1></div><button id="secondReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=3" target="_blank" rel="noopener">開張至順道長第二式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="secondRefFile" accept="video/*"></label><video id="secondRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="secondLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="secondFirstFile" accept="video/*"></label><video id="secondFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="secondPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="secondPair1" class="secSkeleton"></div></div></div>
+<p id="secondPhaseText"></p><button id="secondPlay" type="button">▶ 同步播放兩組</button> <button id="secondPause" type="button">暫停</button></section>
+<p id="secondStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="secondCards"><h2>一次只改一點</h2><article class="card"><h3>1｜前後腳位置</h3><p id="secondTag0" role="status"></p><button id="secondReview0" type="button">回看動作階段</button> <button id="secondStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜雙腕前伸路徑</h3><p id="secondTag1" role="status"></p><button id="secondReview1" type="button">回看動作階段</button> <button id="secondStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜回帶與收勢順序</h3><p id="secondTag2" role="status"></p><button id="secondReview2" type="button">回看動作階段</button> <button id="secondStep2" type="button" disabled>載入示範</button></article></section>
+<section id="secondFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="secondGate"></p><button id="secondWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="secondWholeFile" accept="video/*"></label><video id="secondWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="secondResult" hidden><p id="secondScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="secondTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="secondTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="secondTriple2" class="secSkeleton"></div></div></div><p id="secondFinalPhase"></p><button id="secondFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="thirdLesson" role="tabpanel" aria-labelledby="lesson3" hidden>
+<div class="head"><div><div class="k">第三式</div><h1>調理脾膚需單舉</h1></div><button id="thirdReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=4" target="_blank" rel="noopener">開張至順道長第三式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="thirdRefFile" accept="video/*"></label><video id="thirdRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="thirdLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="thirdFirstFile" accept="video/*"></label><video id="thirdFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="thirdPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="thirdPair1" class="secSkeleton"></div></div></div>
+<p id="thirdPhaseText"></p><button id="thirdPlay" type="button">▶ 同步播放兩組</button> <button id="thirdPause" type="button">暫停</button></section>
+<p id="thirdStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="thirdCards"><h2>一次只改一點</h2><article class="card"><h3>1｜上下手方向</h3><p id="thirdTag0" role="status"></p><button id="thirdReview0" type="button">回看動作階段</button> <button id="thirdStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜換邊前的回收</h3><p id="thirdTag1" role="status"></p><button id="thirdReview1" type="button">回看動作階段</button> <button id="thirdStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜另一側舉按幅度</h3><p id="thirdTag2" role="status"></p><button id="thirdReview2" type="button">回看動作階段</button> <button id="thirdStep2" type="button" disabled>載入示範</button></article></section>
+<section id="thirdFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="thirdGate"></p><button id="thirdWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="thirdWholeFile" accept="video/*"></label><video id="thirdWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="thirdResult" hidden><p id="thirdScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="thirdTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="thirdTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="thirdTriple2" class="secSkeleton"></div></div></div><p id="thirdFinalPhase"></p><button id="thirdFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="fourthLesson" role="tabpanel" aria-labelledby="lesson4" hidden>
+<div class="head"><div><div class="k">第四式</div><h1>左肝右肺如射雕</h1></div><button id="fourthReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=5" target="_blank" rel="noopener">開張至順道長第四式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="fourthRefFile" accept="video/*"></label><video id="fourthRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="fourthLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="fourthFirstFile" accept="video/*"></label><video id="fourthFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="fourthPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="fourthPair1" class="secSkeleton"></div></div></div>
+<p id="fourthPhaseText"></p><button id="fourthPlay" type="button">▶ 同步播放兩組</button> <button id="fourthPause" type="button">暫停</button></section>
+<p id="fourthStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="fourthCards"><h2>一次只改一點</h2><article class="card"><h3>1｜側推手腕高度</h3><p id="fourthTag0" role="status"></p><button id="fourthReview0" type="button">回看動作階段</button> <button id="fourthStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜換邊前的回收</h3><p id="fourthTag1" role="status"></p><button id="fourthReview1" type="button">回看動作階段</button> <button id="fourthStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜另一側側推方向</h3><p id="fourthTag2" role="status"></p><button id="fourthReview2" type="button">回看動作階段</button> <button id="fourthStep2" type="button" disabled>載入示範</button></article></section>
+<section id="fourthFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="fourthGate"></p><button id="fourthWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="fourthWholeFile" accept="video/*"></label><video id="fourthWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="fourthResult" hidden><p id="fourthScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="fourthTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="fourthTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="fourthTriple2" class="secSkeleton"></div></div></div><p id="fourthFinalPhase"></p><button id="fourthFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="fifthLesson" role="tabpanel" aria-labelledby="lesson5" hidden>
+<div class="head"><div><div class="k">第五式</div><h1>回頭望足去心疾</h1></div><button id="fifthReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架只示意一側斜伸、回正及換側的外觀，不判眼神、呼吸或療效。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=6" target="_blank" rel="noopener">開張至順道長第五式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="fifthRefFile" accept="video/*"></label><video id="fifthRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="fifthLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="fifthFirstFile" accept="video/*"></label><video id="fifthFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="fifthPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="fifthPair1" class="secSkeleton"></div></div></div>
+<p id="fifthPhaseText"></p><button id="fifthPlay" type="button">▶ 同步播放兩組</button> <button id="fifthPause" type="button">暫停</button></section>
+<p id="fifthStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="fifthCards"><h2>一次只改一點</h2><article class="card"><h3>1｜雙臂斜向分開</h3><p id="fifthTag0" role="status"></p><button id="fifthReview0" type="button">回看動作階段</button> <button id="fifthStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜肩髖回到起始位置</h3><p id="fifthTag1" role="status"></p><button id="fifthReview1" type="button">回看動作階段</button> <button id="fifthStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜換側時的手臂方向</h3><p id="fifthTag2" role="status"></p><button id="fifthReview2" type="button">回看動作階段</button> <button id="fifthStep2" type="button" disabled>載入示範</button></article></section>
+<section id="fifthFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="fifthGate"></p><button id="fifthWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="fifthWholeFile" accept="video/*"></label><video id="fifthWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="fifthResult" hidden><p id="fifthScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="fifthTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="fifthTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="fifthTriple2" class="secSkeleton"></div></div></div><p id="fifthFinalPhase"></p><button id="fifthFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="sixthLesson" role="tabpanel" aria-labelledby="lesson6" hidden>
+<div class="head"><div><div class="k">第六式</div><h1>五勞七傷往後瞧</h1></div><button id="sixthReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架只示意雙手下按、雙足位置及左右轉身之間的回正的外觀，不判眼神、呼吸或療效。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=7" target="_blank" rel="noopener">開張至順道長第六式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="sixthRefFile" accept="video/*"></label><video id="sixthRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="sixthLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="sixthFirstFile" accept="video/*"></label><video id="sixthFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="sixthPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="sixthPair1" class="secSkeleton"></div></div></div>
+<p id="sixthPhaseText"></p><button id="sixthPlay" type="button">▶ 同步播放兩組</button> <button id="sixthPause" type="button">暫停</button></section>
+<p id="sixthStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="sixthCards"><h2>一次只改一點</h2><article class="card"><h3>1｜雙手由上向下</h3><p id="sixthTag0" role="status"></p><button id="sixthReview0" type="button">回看動作階段</button> <button id="sixthStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜轉身時雙足位置</h3><p id="sixthTag1" role="status"></p><button id="sixthReview1" type="button">回看動作階段</button> <button id="sixthStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜先回正再換側</h3><p id="sixthTag2" role="status"></p><button id="sixthReview2" type="button">回看動作階段</button> <button id="sixthStep2" type="button" disabled>載入示範</button></article></section>
+<section id="sixthFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="sixthGate"></p><button id="sixthWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="sixthWholeFile" accept="video/*"></label><video id="sixthWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="sixthResult" hidden><p id="sixthScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="sixthTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="sixthTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="sixthTriple2" class="secSkeleton"></div></div></div><p id="sixthFinalPhase"></p><button id="sixthFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="seventhLesson" role="tabpanel" aria-labelledby="lesson7" hidden>
+<div class="head"><div><div class="k">第七式</div><h1>鳳凰展翅周身力</h1></div><button id="seventhReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架只示意雙臂上移、一高一低，以及換側後的方向的外觀，不判眼神、呼吸或療效。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=8" target="_blank" rel="noopener">開張至順道長第七式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="seventhRefFile" accept="video/*"></label><video id="seventhRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="seventhLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="seventhFirstFile" accept="video/*"></label><video id="seventhFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="seventhPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="seventhPair1" class="secSkeleton"></div></div></div>
+<p id="seventhPhaseText"></p><button id="seventhPlay" type="button">▶ 同步播放兩組</button> <button id="seventhPause" type="button">暫停</button></section>
+<p id="seventhStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="seventhCards"><h2>一次只改一點</h2><article class="card"><h3>1｜雙臂上移</h3><p id="seventhTag0" role="status"></p><button id="seventhReview0" type="button">回看動作階段</button> <button id="seventhStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜雙臂一高一低</h3><p id="seventhTag1" role="status"></p><button id="seventhReview1" type="button">回看動作階段</button> <button id="seventhStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜換側時高低反轉</h3><p id="seventhTag2" role="status"></p><button id="seventhReview2" type="button">回看動作階段</button> <button id="seventhStep2" type="button" disabled>載入示範</button></article></section>
+<section id="seventhFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="seventhGate"></p><button id="seventhWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="seventhWholeFile" accept="video/*"></label><video id="seventhWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="seventhResult" hidden><p id="seventhScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="seventhTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="seventhTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="seventhTriple2" class="secSkeleton"></div></div></div><p id="seventhFinalPhase"></p><button id="seventhFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="eighthLesson" role="tabpanel" aria-labelledby="lesson8" hidden>
+<div class="head"><div><div class="k">第八式</div><h1>兩足頓頓飲嗜消</h1></div><button id="eighthReset" type="button">重設示範</button></div>
+<p class="minor">先看一式，再按示範走複驗流程。骨架只示意手部下移、腳跟抬起和腳跟回落的外觀，不判眼神、呼吸或療效。骨架是原創動作示意，並非從示範影片擷取；複驗結果為模擬。</p>
+<section class="card"><h2>開始｜示範與第一次練習</h2><div class="startgrid">
+<div><h3>左｜道長示範</h3><a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=9" target="_blank" rel="noopener">開張至順道長第八式單式原片（B 站）</a><label>選本機示範影片<input type="file" id="eighthRefFile" accept="video/*"></label><video id="eighthRefVideo" controls playsinline preload="metadata" hidden></video></div>
+<div><h3>右｜第一次練習</h3><button id="eighthLoad" type="button">載入示範流程</button><label>選本機練習影片<input type="file" id="eighthFirstFile" accept="video/*"></label><video id="eighthFirstVideo" controls playsinline preload="metadata" hidden></video></div></div>
+<h2>兩組骨架同步示意</h2><div class="startgrid"><div><b>示範圖解</b><div id="eighthPair0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="eighthPair1" class="secSkeleton"></div></div></div>
+<p id="eighthPhaseText"></p><button id="eighthPlay" type="button">▶ 同步播放兩組</button> <button id="eighthPause" type="button">暫停</button></section>
+<p id="eighthStatus" role="status" aria-live="polite">可直接載入示範流程，不須自行拍片。</p>
+<section id="eighthCards"><h2>一次只改一點</h2><article class="card"><h3>1｜雙手下移</h3><p id="eighthTag0" role="status"></p><button id="eighthReview0" type="button">回看動作階段</button> <button id="eighthStep0" type="button" disabled>載入示範</button></article><article class="card"><h3>2｜腳跟抬起</h3><p id="eighthTag1" role="status"></p><button id="eighthReview1" type="button">回看動作階段</button> <button id="eighthStep1" type="button" disabled>載入示範</button></article><article class="card"><h3>3｜腳跟回落</h3><p id="eighthTag2" role="status"></p><button id="eighthReview2" type="button">回看動作階段</button> <button id="eighthStep2" type="button" disabled>載入示範</button></article></section>
+<section id="eighthFinal" class="card"><h2>最後驗收｜完整影片</h2><p id="eighthGate"></p><button id="eighthWholeDemo" type="button" disabled>載入完整示範</button><label>選本機完整影片（僅回看）<input type="file" id="eighthWholeFile" accept="video/*"></label><video id="eighthWholeVideo" controls playsinline preload="metadata" hidden></video>
+<div id="eighthResult" hidden><p id="eighthScore" class="score"></p><h2>三組骨架同步示意</h2><div class="triGrid"><div><b>示範圖解</b><div id="eighthTriple0" class="secSkeleton"></div></div><div><b>第一次樣本</b><div id="eighthTriple1" class="secSkeleton"></div></div><div><b>第二次樣本</b><div id="eighthTriple2" class="secSkeleton"></div></div></div><p id="eighthFinalPhase"></p><button id="eighthFullPlay" type="button">▶ 重播三組</button></div></section>
+</section><section id="laterLesson" class="card next" role="tabpanel" aria-labelledby="lesson2" hidden><div class="k">跟練功能建置中</div><h1 id="laterTitle"></h1><p>可先看張至順道長示範。本式的骨架對照、重拍複驗和整段評分尚未完成。</p><div class="laterButtons"><button id="openLaterPlayer" type="button">載入本式示範</button> <a id="laterLink" target="_blank" rel="noopener">到 B 站看原片</a></div><div id="laterPlayer"></div></section><section id="closingReference" class="card" aria-labelledby="closingTitle">
+<h2 id="closingTitle">收功式（收式）｜第八式之後</h2>
+<p>原片另有獨立收功段，和第八式結尾分開。可對照雙手回落與站姿收束；本段只供參考，不計分。</p>
+<a href="https://www.bilibili.com/video/BV1eF411e7kH/?p=10" target="_blank" rel="noopener">看收功式原片（B 站第 10 分集，42 秒）</a>　<a href="#openingReference">回到預備式</a>
+<div class="bookdemo" id="closingDemo">
+<p class="minor">自製動作階段示意，依《圖解八部金剛功》（張至順道長演示）整理；不是原片抽取骨架或實際速度。不判掌心方向、內勁與呼吸。</p>
+<svg viewBox="0 0 300 250" role="img" aria-label="自製動作階段示意" width="100%" style="max-height:250px;background:#eef4ed;border-radius:8px"><line x1="68" y1="230" x2="232" y2="230" stroke="#c6d4c9" stroke-dasharray="5 4"/><circle cx="150" cy="39" r="17" fill="#fff" stroke="#355e54" stroke-width="4"/><path d="M150 56 L150 66 M120 70 L180 70 M150 66 L150 149 M131 149 L169 149" fill="none" stroke="#355e54" stroke-width="5" stroke-linecap="round"/><path class="leftArm" fill="none" stroke="#248773" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="rightArm" fill="none" stroke="#ce8c31" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="legs" fill="none" stroke="#355e54" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<p class="phase" aria-live="polite"></p><div class="democontrol"><button type="button" class="play">播放示意</button> <button type="button" class="pause">暫停</button> <button type="button" class="reset">重播</button><input type="range" min="0" max="300" value="0" aria-label="示意進度" class="seek" style="width:100%"></div>
+<p><button type="button" class="embed">在本頁載入原片</button> <a href="https://www.changshougong.com/book.php?file=%E5%9B%BE%E8%A7%A3%E5%85%AB%E9%83%A8%E9%87%91%E5%88%9A%E5%8A%9F.pdf" target="_blank" rel="noopener">圖解來源</a></p><p class="minor">原片由 B 站播放器提供；若網路或平台限制播放，仍可觀看上方離線示意。</p><div class="embedslot"></div></div></section>
+</main><script>
+</script><script id="poseFixture" type="application/json">{"A":{"10":{"0":[59.61,26.72,1.0],"11":[65.53,33.65,1.0],"12":[53.46,33.46,1.0],"13":[74.27,32.76,0.99],"14":[44.79,31.99,0.99],"15":[81.71,29.15,0.95],"16":[37.23,28.63,0.97],"23":[62.98,53.34,1.0],"24":[55.47,52.96,1.0],"25":[62.37,67.47,0.99],"26":[55.0,66.84,0.99],"27":[62.99,79.11,0.99],"28":[54.43,78.82,0.99],"29":[62.05,80.02,0.93],"30":[54.58,79.48,0.94],"31":[62.42,84.31,0.99],"32":[54.45,83.19,0.99]},"16":{"0":[59.57,27.43,1.0],"11":[58.07,32.28,0.99],"12":[61.72,32.11,0.98],"13":[58.78,23.94,0.93],"14":[61.91,24.0,0.73],"15":[57.43,13.48,0.72],"16":[63.15,15.42,0.8],"23":[58.23,51.25,1.0],"24":[58.57,51.48,1.0],"25":[57.74,63.38,0.97],"26":[56.9,63.35,0.78],"27":[59.1,75.78,0.97],"28":[56.32,74.54,0.9],"29":[59.94,77.63,0.87],"30":[56.78,76.92,0.91],"31":[55.66,78.61,0.93],"32":[52.67,77.48,0.87]},"18":{"0":[59.78,27.68,1.0],"11":[65.13,33.74,1.0],"12":[53.7,34.02,1.0],"13":[74.75,33.91,0.99],"14":[44.46,32.81,0.99],"15":[78.96,31.24,0.91],"16":[37.01,31.12,0.93],"23":[62.91,53.41,1.0],"24":[55.34,52.73,1.0],"25":[61.38,65.95,0.99],"26":[54.02,65.85,0.97],"27":[61.92,77.64,0.99],"28":[53.68,77.3,0.98],"29":[61.01,79.05,0.89],"30":[53.87,78.43,0.93],"31":[60.4,82.88,0.99],"32":[53.09,80.77,0.98]}},"B":{"19":{"0":[52.05,57.64,1.0],"11":[61.7,72.79,1.0],"12":[39.23,71.3,1.0],"13":[77.06,76.11,1.0],"14":[24.14,73.84,0.99],"15":[92.5,76.32,1.0],"16":[9.47,73.65,0.97],"23":[55.96,107.03,1.0],"24":[42.58,106.19,1.0],"25":[61.19,132.47,0.96],"26":[38.12,130.51,0.97],"27":[64.39,154.5,0.91],"28":[32.7,151.74,0.94],"29":[62.78,157.65,0.7],"30":[32.53,154.92,0.67],"31":[68.88,162.26,0.86],"32":[29.14,158.96,0.9]},"24":{"0":[51.87,58.21,1.0],"11":[59.01,69.14,0.99],"12":[42.2,68.91,1.0],"13":[57.09,53.57,0.95],"14":[42.41,52.52,0.99],"15":[53.62,39.03,0.89],"16":[49.48,38.19,0.97],"23":[56.55,101.15,1.0],"24":[44.14,101.13,1.0],"25":[59.11,126.69,0.93],"26":[39.54,126.17,0.96],"27":[61.25,147.13,0.89],"28":[33.95,149.14,0.94],"29":[60.48,150.02,0.55],"30":[34.05,152.2,0.59],"31":[65.1,156.28,0.82],"32":[30.28,158.44,0.88]},"54":{"0":[51.87,60.37,1.0],"11":[63.3,70.57,1.0],"12":[42.84,70.18,1.0],"13":[78.22,72.74,1.0],"14":[27.51,71.73,1.0],"15":[91.86,73.08,1.0],"16":[14.44,72.42,0.99],"23":[59.42,105.98,1.0],"24":[46.54,106.03,1.0],"25":[64.33,131.15,0.95],"26":[40.83,130.57,0.97],"27":[68.09,152.96,0.82],"28":[35.83,151.99,0.92],"29":[65.98,154.89,0.53],"30":[36.85,154.58,0.67],"31":[69.92,159.56,0.79],"32":[31.48,158.32,0.88]}}}</script><script>(()=>{
+'use strict';
+const el=id=>document.getElementById(id), cards=el('loopCards'), msg=el('loopStatus');
+const defs=[
+ {id:'feet',name:'站距', phase:'側平舉',target:.72,tol:.25,noise:.10,guide:'保持正面全身入鏡，拍到站穩與側平舉；比對腳踝間距相對肩寬，不必硬收腳。'},
+ {id:'level',name:'側平舉時的雙腕高度',phase:'側平舉',target:0,tol:.13,noise:.06,guide:'拍到雙臂側平舉停住的一小段，讓左右手腕都在畫面內。'},
+ {id:'reach',name:'上插時的雙腕高度',phase:'上插到頂',target:0,tol:.13,noise:.06,guide:'拍到上舉、到頂的位置；手抬到頭上時不要出框。'}];
+let mode=null,list=[],active=0,busy=false,baselineUrl=null,finalState='', wholeResult=null, wholeUrl=null, mp=null;
+const attempts={},recheckUrls={};
+const triPhases=['側平舉','上插到頂','分手回落'];
+const data=JSON.parse(document.getElementById("poseFixture").textContent);
+const triRef=[10,16,18].map(t=>({t,p:data.A[t]}));
+const triDemo=[19,24,54].map(t=>({t,p:data.B[t]}));
+const triEdges=[[0,11],[0,12],[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[27,29],[29,31],[24,26],[26,28],[28,30],[30,32]];
+const stageWanted=['side','up','return'];
+let firstTri=null,lastTri=null,triPhase=0,triTimer=null;
+function stopTri(){if(triTimer!==null){clearInterval(triTimer);triTimer=null;}}
+function trialTri(){return triDemo.map(({t,p},i)=>{
+ const q=JSON.parse(JSON.stringify(p));const mid=(q[27][0]+q[28][0])/2;
+ for(const k of [25,26,27,28,29,30,31,32])if(q[k])q[k][0]=mid+(q[k][0]-mid)*(k===25||k===26?.78:.65);
+ return {t:2.3+1.8*i,p:q};
+});}
+function triSvg(frame,color){
+ const p=frame?.p;
+ const valid=i=>p?.[i]&&p[i].every(Number.isFinite)&&p[i][2]>=.55;
+ if(![11,12,23,24].every(valid))return '<p>未抓到<br>此階段</p>';
+ const x0=(p[23][0]+p[24][0])/2,y0=(p[23][1]+p[24][1])/2;
+ const dx=(p[11][0]+p[12][0])/2-x0,dy=(p[11][1]+p[12][1])/2-y0;
+ const scale=31/Math.max(Math.hypot(dx,dy),5);
+ const x=i=>105+(p[i][0]-x0)*scale,y=i=>112+(p[i][1]-y0)*scale;
+ const lines=triEdges.filter(([a,b])=>valid(a)&&valid(b)).map(([a,b])=>'<line x1="'+x(a)+'" y1="'+y(a)+'" x2="'+x(b)+'" y2="'+y(b)+'"/>').join('');
+ const dots=Object.keys(p).filter(valid).map(i=>'<circle cx="'+x(i)+'" cy="'+y(i)+'" r="2.9"/>').join('');
+ return '<svg viewBox="0 0 210 206" role="img" aria-label="對齊髖部的骨架圖"><path d="M 105 2 V 204 M 4 112 H 206" stroke="#bfcbc0" stroke-dasharray="4 4"/><g fill="none" stroke="'+color+'" stroke-width="3.5" stroke-linecap="round">'+lines+'</g><g fill="#fff" stroke="'+color+'" stroke-width="1.7">'+dots+'</g></svg>';
+}
+function showTri(){
+ const visible=Boolean(firstTri&&lastTri);
+ el('triCompare').hidden=!visible;if(!visible){stopTri();return;}
+ const blocks=[triRef,firstTri,lastTri],colors=['#075e53','#375ca0','#982e22'];
+ el('triNote').textContent=mode==='demo'?'示範為流程用樣例，不是你上傳的影片。':'三組依同一動作階段輪播；左欄沿用前版參考片取點，中、右欄是你上傳的兩支。保留各自秒數，不評速度。';
+ el('triTitle1').textContent=mode==='demo'?'第一次（樣例）':'第一次練習';
+ el('triTitle2').textContent=mode==='demo'?'第二次（模擬）':'第二次完整練習';
+ for(let i=0;i<3;i++){
+  const item=blocks[i][triPhase];el('triSvg'+i).innerHTML=triSvg(item,colors[i]);
+  el('triTime'+i).textContent=triPhases[triPhase]+'｜'+(item?(mode==='demo'&&i===2?'模擬 ': '原片 ')+item.t.toFixed(1)+' 秒':'證據不足');
+ }
+ [...el('triPhases').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===triPhase)));
+ el('triSource').href='https://www.youtube.com/watch?v=Ayz3r7RlWkE&t='+triRef[triPhase].t+'s';
+ for (const [i,url] of [[1,baselineUrl],[2,wholeUrl]]){
+  const b=el('triBack'+i), item=blocks[i][triPhase];b.hidden=!url||!item;b.onclick=()=>item&&url&&measured(item.t,url);
+ }
+}
+function startTri(){if(!firstTri||!lastTri)return;stopTri();triPhase=0;showTri();triTimer=setInterval(()=>{
+ if(el('firstLesson').hidden){stopTri();return;}triPhase=(triPhase+1)%triPhases.length;showTri();
+ },1100);}
+el('triPlay').onclick=startTri;
+el('triStop').onclick=stopTri;
+[...el('triPhases').children].forEach((b,i)=>b.onclick=()=>{stopTri();triPhase=i;showTri();});
+function capture(f,p,w,h,t){
+ if(!f||!p)return f;
+ const keep=[0,11,12,13,14,15,16,23,24,25,26,27,28,29,30,31,32];
+ if([11,12,23,24].every(i=>p[i]&&(p[i].visibility??0)>=.65)){
+  f.clip={t,p:Object.fromEntries(keep.filter(i=>p[i]).map(i=>[i,[p[i].x*w,p[i].y*h,p[i].visibility??0]]))};
+  const shoulders=(p[11].y+p[12].y)/2,torso=(p[23].y+p[24].y)/2-shoulders;
+  const gap=Math.abs(p[11].x-p[12].x), wrists=[p[15],p[16]];
+  f.fallBand=wrists.every(z=>z&&(z.visibility??0)>=.65&&Math.abs(z.y-shoulders)<.36*torso)&&Math.abs(wrists[0].x-wrists[1].x)>gap*1.25;
+ }
+ return f;
+}
+function selectTri(frames){
+ const pRun=(key,start=0)=>{
+  for(let j=start;j+2<frames.length;j++){
+   if(frames.slice(j,j+3).every(f=>f?.[key]&&f.clip))return j+1;
+  }
+  return -1;
+ };
+ const a=pRun('side'),b=a<0?-1:pRun('up',a+1),end=b<0?-1:pRun('down',b+1);
+ const after=b<0||end<0?-1:frames.findIndex((f,i)=>i>b&&i<end&&f?.fallBand&&f.clip);
+ return [a,b,after].map(i=>i<0?null:frames[i].clip);
+}
+
+const E=(x,d)=>Math.abs(x-d.target), F=n=>n.toFixed(2);
+const fakeBefore={feet:{value:1.48,t:3.0,n:5},level:{value:.27,t:3.3,n:6},reach:{value:.23,t:6.5,n:5}};
+const fakeAfter={feet:[1.18,.81],level:[.08],reach:[.07]};
+const rank=m=>defs.filter(d=>m[d.id]&& E(m[d.id].value,d)>d.tol+d.noise)
+ .sort((a,b)=>(E(m[b.id].value,b)-b.tol)/b.tol-(E(m[a.id].value,a)-a.tol)/a.tol).slice(0,3);
+function compare(d,b,m){
+ if(!m||m.n<3)return '看不清';
+ if(E(m.value,d)<=d.tol)return '已達標';
+ if(E(b.value,d)-E(m.value,d)>=d.noise)return '有改善，仍待改進';
+ return '仍待改進';
+}
+function record(i,m,url){
+ if(i!==active||i>=list.length)return false;
+ const r=list[i];r.m=m;r.state=compare(r.d,r.b,m);
+ if(url){if(recheckUrls[r.d.id])URL.revokeObjectURL(recheckUrls[r.d.id]);recheckUrls[r.d.id]=url;}
+ if(r.state==='已達標'){active++;finalState='';}
+ render();
+ msg.textContent=r.d.name+'：'+r.state+(active<list.length?'。目前只練第 '+(active+1)+' 項。':'。請重拍完整一式。');
+ if(r.state==='看不清')msg.textContent='看不清「'+r.d.phase+'」或有效影格不足。'+r.d.guide;
+ return true;
+}
+function measured(t,url){
+ if(!url)return;
+ const v=el('loopPlayer');el('loopReview').hidden=false;
+ const seek=()=>{v.currentTime=Math.min(t,Math.max(0,v.duration-.1));v.focus();};
+ if(v.getAttribute('src')===url&&v.readyState>=1)seek();
+ else{v.addEventListener('loadedmetadata',seek,{once:true});v.src=url;}
+ el('loopReview').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function button(parent,label,handler,disabled=false){const x=document.createElement('button');x.type='button';x.textContent=label;x.disabled=disabled;x.onclick=handler;parent.append(x);return x;}
+function line(parent,text,cls){const p=document.createElement('p');p.textContent=text;if(cls)p.className=cls;parent.append(p);return p;}
+function render(){
+ cards.replaceChildren();
+ list.forEach((r,i)=>{
+  const a=document.createElement('article');a.className='card loop-card';
+  const h=document.createElement('h3');h.textContent=(i+1)+'｜'+r.d.name+' · '+(r.state||(i===active?'本輪要改':'未解鎖'));a.append(h);
+  line(a,r.d.guide,'muted');
+  line(a,'初次 '+r.b.t.toFixed(1)+' 秒：'+F(r.b.value)+' ｜ 本頁參考 '+F(r.d.target)+(r.m?' ｜ 這次 '+r.m.t.toFixed(1)+' 秒：'+F(r.m.value):''));
+  if(baselineUrl)button(a,'回看第一次 '+r.b.t.toFixed(1)+' 秒',()=>measured(r.b.t,baselineUrl));
+  if(r.m&&recheckUrls[r.d.id])button(a,'回看這次 '+r.m.t.toFixed(1)+' 秒',()=>measured(r.m.t,recheckUrls[r.d.id]));
+  const lock=i!==active||busy;
+  if(mode==='demo')button(a,'載入示範（模擬）',()=>{
+    const k=attempts[r.d.id]||0,z=fakeAfter[r.d.id];attempts[r.d.id]=k+1;
+    record(i,{value:z[Math.min(k,z.length-1)],t:2+k*.2,n:5});
+  },lock);
+  else{
+    const L=document.createElement('label');L.textContent='重新上傳練習影片';
+    const f=document.createElement('input');f.type='file';f.accept='video/*';f.disabled=lock;f.setAttribute('aria-label','重拍第 '+(i+1)+' 項：'+r.d.name);
+    f.onchange=()=>{if(f.files[0])run(f.files[0],i);};L.append(f);a.append(L);
+  }
+  cards.append(a);
+ });
+ const unlocked=mode!==null&&active===list.length&&(list.length>0||finalState!=='');
+ const open=el('loopWholeOpen');
+ open.disabled=!unlocked||busy;
+ open.textContent=mode==='demo'?'載入完整示範（模擬）':'上傳完整影片';
+ el('loopWhole').disabled=!unlocked||busy;
+ el('loopFinalMsg').textContent=!mode
+   ?'先選「試玩三項流程」或「用我的影片」。這個入口會留在這裡。'
+   :!unlocked
+     ?(list.length?'已達標 '+active+'／'+list.length+' 項。全部通過後即可上傳完整影片。':'先分析第一次的完整練習影片，再開始逐項重拍。')
+     :(finalState||'已解鎖。重新拍完整第一式，包含側平舉、上插與回落，再上傳整段影片評分。');
+ el('loopReport').hidden=!wholeResult;
+ if(wholeResult){
+  const {score,passed,items,complete}=wholeResult;
+  el('loopScore').textContent=score===null?'暫不給分｜影像證據不足':score+'／100 分｜'+passed+'／'+items.length+' 項達標';
+  el('loopCoverage').textContent=complete?'完整順序：側平舉 → 上插 → 回落。分數是本輪驗收項目達標比例，不是全功法相似度。':'未確認完整順序：請拍到側平舉、上插和回落。';
+  const ul=el('loopBreakdown');ul.replaceChildren();
+  for(const {d,m,pass} of items){
+   const li=document.createElement('li');
+   li.textContent=d.name+'｜'+(pass===null?'看不清':pass?'達標':'未達標')+(m?.n>=3&&Number.isFinite(m.t)?'｜原片 '+m.t.toFixed(1)+' 秒':'');
+   if(wholeUrl&&m?.n>=3&&Number.isFinite(m.t))button(li,'回看整段時間點',()=>measured(m.t,wholeUrl));
+   ul.append(li);
+  }
+ }
+ showTri();
+ el('loopDemo').disabled=busy;el('loopVideo').disabled=busy||!firstFile;el('loopFirst').disabled=busy;el('fileB').disabled=busy;el('onlineB').disabled=busy;el('reset').disabled=busy;
+}
+function begin(m){list=rank(m).map(d=>({d,b:m[d.id],state:'',m:null}));active=0;
+ const coverage=Object.keys(m).length;
+ finalState=!list.length?(coverage===3?'初次量測沒有超出試作容差的項目，可再拍完整一式確認。':'目前沒有足夠證據列出改進點；請拍完整一式再測。'):'';
+ if(!list.length&&coverage!==3){msg.textContent=finalState;finalState='';}
+ else msg.textContent=list.length?'已列出 '+list.length+' 個有證據的項目。先改第 1 項。':finalState;
+ render();
+}
+function reset(next){
+ if(busy)return false;
+ stopTri();firstTri=null;lastTri=null;triPhase=0;
+ mode=next;list=[];active=0;finalState='';wholeResult=null;
+ if(wholeUrl)URL.revokeObjectURL(wholeUrl);wholeUrl=null;
+ if(baselineUrl)URL.revokeObjectURL(baselineUrl);baselineUrl=null;
+ for(const k in recheckUrls){URL.revokeObjectURL(recheckUrls[k]);delete recheckUrls[k];}
+ for(const k in attempts)delete attempts[k];
+ el('loopReview').hidden=true;el('loopPlayer').removeAttribute('src');
+ el('loopFirst').value='';el('loopWhole').value='';el('loopFirstWrap').hidden=true;
+ return true;
+}
+el('loopDemo').onclick=()=>{if(reset('demo')){firstTri=triDemo;begin(fakeBefore);msg.textContent='模擬模式：三個項目和數值是測試資料，不是影片評分。點第 1 項的重拍按鈕開始。';}};
+let firstFile=null;
+el('fileB').addEventListener('change',()=>{firstFile=el('fileB').files?.[0]||null;if(!busy){reset(null);render();}});
+el('onlineB').addEventListener('click',()=>{firstFile=null;if(!busy){reset(null);render();}});
+el('reset').addEventListener('click',()=>{if(reset(null)){render();msg.textContent='流程已重設，可再按「載入示範」或分析右欄影片。';}});
+el('loopVideo').onclick=()=>{if(firstFile&&reset('real'))run(firstFile,-1);};
+function finish(m,complete,url,trip=null){
+ stopTri();triPhase=0;lastTri=trip;
+ if(wholeUrl)URL.revokeObjectURL(wholeUrl);wholeUrl=url??null;
+ const specs=list.length?list.map(x=>x.d):defs;
+ const items=specs.map(d=>{
+  const x=m[d.id];
+  return {d,m:x,pass:x&&x.n>=3?E(x.value,d)<=d.tol:null};
+ });
+ const passed=items.filter(x=>x.pass===true).length;
+ const score=complete&&items.every(x=>x.pass!==null)?Math.round(100*passed/items.length):null;
+ wholeResult={score,passed,items,complete};
+ if(!complete){finalState='看不清完整順序：需拍到側平舉 → 上插 → 回落。請重拍，不變更已完成項目。';msg.textContent=finalState;render();return;}
+ if(score===null){finalState='整段有要驗收的點看不清，暫不給總分。請重拍可見的完整一式。';msg.textContent=finalState;render();return;}
+ const fail=items.find(x=>!x.pass);
+ if(fail){
+  const n=list.findIndex(x=>x.d.id===fail.d.id);
+  if(n>=0){active=n;for(let i=n;i<list.length;i++){list[i].state='';list[i].m=null;}}
+  finalState='整段未完全通過：先回到「'+fail.d.name+'」複查。原整式成績保留供回看。';
+  msg.textContent=finalState;render();return;
+ }
+ finalState='整式複查通過：本輪項目能一起做到。只代表可見外形符合本頁試作規則。';
+ msg.textContent=finalState;render();
+}
+el('loopWholeDemo').onclick=()=>{finish({feet:{value:.79,n:5,t:3},level:{value:.06,n:6,t:3.3},reach:{value:.07,n:5,t:6.4}},true,null,trialTri());startTri();};
+el('loopFirst').onchange=e=>{if(e.target.files[0])run(e.target.files[0],-1);e.target.value='';};
+el('loopWholeOpen').onclick=()=>{
+ if(el('loopWholeOpen').disabled)return;
+ if(mode==='demo')el('loopWholeDemo').onclick();
+ else if(mode==='real')el('loopWhole').click();
+};
+el('loopWhole').onchange=e=>{if(e.target.files[0])run(e.target.files[0],-2);e.target.value='';};
+const quant=xs=>{if(xs.length<3)return null;const med=xs.slice().sort((a,b)=>a.value-b.value)[Math.floor(xs.length/2)];return {...med,n:xs.length};};
+function feature(p,w,h,t){
+ const ok=ix=>ix.every(i=>p?.[i]&&(p[i].visibility??0)>=.65&&p[i].x>.015&&p[i].x<.985&&p[i].y>.015&&p[i].y<.985);
+ if(!ok([11,12,23,24,15,16]))return null;
+ const x=i=>p[i].x*w,y=i=>p[i].y*h;
+ const sy=(y(11)+y(12))/2, hy=(y(23)+y(24))/2,L=hy-sy,S=Math.abs(x(11)-x(12));
+ if(L<h*.095||S/L<.36||S/L>1.3||Math.abs(y(11)-y(12))>L*.20)return null;
+ const out={};
+ if(ok([13,14]) && [15,16].every(i=>Math.abs(y(i)-sy)<.32*L) &&
+   Math.min(x(15),x(16))<Math.min(x(11),x(12))-.18*S&&Math.max(x(15),x(16))>Math.max(x(11),x(12))+.18*S){
+  out.side=true;out.level={t,value:Math.abs(y(15)-y(16))/L};
+  if(ok([27,28]))out.feet={t,value:Math.abs(x(27)-x(28))/S};
+ }
+ if(Math.max(y(15),y(16))<sy-.60*L && Math.abs(x(15)-x(16))<S*.85){
+  out.up=true;out.reach={t,value:Math.abs(y(15)-y(16))/L};
+ }
+ if(Math.min(y(15),y(16))>sy+.62*L)out.down=true;
+ return out;
+}
+function measure(frames){
+ const vals={feet:[],level:[],reach:[]};let stage=0,streak=0;
+ for(const f of frames){
+  if(f) for(const k of Object.keys(vals))if(f[k])vals[k].push(f[k]);
+  if(stage<3&&f?.[['side','up','down'][stage]]){if(++streak>=3){stage++;streak=0;}}else streak=0;
+ }
+ return {m:Object.fromEntries(Object.entries(vals).map(([k,x])=>[k,quant(x)]).filter(x=>x[1])),complete:stage===3};
+}
+async function model(){
+ if(mp)return mp;
+ const base='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22-rc.20250304';
+ const mod=await import(base+'/vision_bundle.mjs');
+ const runtime=await mod.FilesetResolver.forVisionTasks(base+'/wasm');
+ mp=await mod.PoseLandmarker.createFromOptions(runtime,{baseOptions:{
+ modelAssetPath:'https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task',delegate:'CPU'
+ },runningMode:'IMAGE',numPoses:1,minPoseDetectionConfidence:.5});
+ return mp;
+}
+let posePromise=null;window.jgPoseModel=()=>posePromise??=(model().catch(e=>{posePromise=null;throw e;}));
+async function timeout(p,ms,label){let t;try{return await Promise.race([p,new Promise((_,no)=>{t=setTimeout(()=>no(Error(label)),ms);})]);}finally{clearTimeout(t);}}
+const wait=(v,event,fn)=>new Promise((yes,no)=>{
+ const clear=()=>{v.removeEventListener(event,ok);v.removeEventListener('error',bad);};
+ const ok=()=>{clear();yes();},bad=()=>{clear();no(Error('影片格式無法讀取'));};
+ v.addEventListener(event,ok);v.addEventListener('error',bad);fn();
+});
+async function analyze(url){
+ const v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';
+ try{
+  await timeout(wait(v,'loadeddata',()=>{v.src=url;v.load();}),12000,'影片讀取逾時');
+  if(!Number.isFinite(v.duration)||v.duration<1.2||v.duration>45)throw Error('請選 1.2–45 秒、單人單式的 MP4');
+  const pose=await timeout(window.jgPoseModel(),35000,'模型載入失敗，請確認能連到模型來源，或先試玩模擬流程');
+  const out=[],step=Math.max(1/6,v.duration/210);
+  const c=document.createElement('canvas'),ratio=Math.min(1,640/Math.max(v.videoWidth,v.videoHeight));
+  c.width=Math.round(v.videoWidth*ratio);c.height=Math.round(v.videoHeight*ratio);const ctx=c.getContext('2d');
+  let count=0;
+  for(let t=.05;t<v.duration-.08;t+=step){
+   if(Math.abs(v.currentTime-t)>.014)await timeout(wait(v,'seeked',()=>v.currentTime=t),6500,'影片無法定位影格');
+   ctx.drawImage(v,0,0,c.width,c.height);
+   const p=pose.detect(c).landmarks[0];out.push(capture(feature(p,c.width,c.height,v.currentTime),p,c.width,c.height,v.currentTime));
+   if((++count)%8===0){msg.textContent='分析影片中 '+Math.round(100*t/v.duration)+'%';await new Promise(r=>setTimeout(r,0));}
+  }
+  return {...measure(out),trip:selectTri(out)};
+ }finally{v.removeAttribute('src');v.load();}
+}
+async function run(file,i){
+ if(busy||mode!=='real'||(i>=0&&i!==active))return;
+ if(i===-1&&!reset('real'))return;
+ busy=true;render();msg.textContent='正在讀取影片、載入模型…';
+ const url=URL.createObjectURL(file);let kept=false;
+ try{
+  const {m,complete,trip}=await analyze(url);
+  if(i===-1){if(!complete){msg.textContent='第一次請拍完整一式：側平舉 → 上插 → 回落。目前看不到完整順序。';return;}baselineUrl=url;firstTri=trip;kept=true;begin(m);}
+  else if(i===-2){finish(m,complete,url,trip);kept=true;if(complete&&firstTri&&lastTri){startTri();el('triCompare').scrollIntoView({block:'nearest',behavior:'smooth'});}}
+  else kept=record(i,m[list[i].d.id],url);
+ }catch(e){
+  msg.textContent=e?.message?.includes('Failed to fetch')?'模型下載未成功。請檢查網路，或先試玩模擬流程。':('這段沒有評分：'+(e.message||'請重試'));
+ }finally{if(!kept)URL.revokeObjectURL(url);busy=false;render();}
+}
+render();
+})();
+</script><script>(()=>{
+const Q=x=>document.getElementById(x), sides=['A','B'];
+const v=sides.map(k=>Q('video'+k)), F=sides.map(k=>Q('file'+k)), images=sides.map(k=>Q('thumb'+k));
+const bvs=[['BV1eF411e7kH',430555273,2],['BV1ij411E7Je',1332573241,1]];
+const c=['#075e53','#304b86'], live=[null,null], iframe=[null,null], last=[-1,-1];
+const e=[[0,11],[0,12],[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[27,31],[24,26],[26,28],[28,32]];
+let m=null,cv=null, sync=null, loading=false;
+const report=t=>Q('frontStatus').textContent=t;
+function refresh(){Q('playLocal').disabled=!v.every((x,i)=>live[i]&&x.readyState>=1);Q('drawLocal').disabled=loading||!v.some((x,i)=>live[i]&&x.readyState>=2);}
+function endSync(){if(sync!==null){clearInterval(sync);sync=null;}v.forEach(x=>x.pause());}
+function close(i){if(iframe[i]){iframe[i].remove();iframe[i]=null;}}
+function demo(i){
+ close(i);
+ if(live[i]){endSync();v[i].removeAttribute('src');v[i].load();URL.revokeObjectURL(live[i]);live[i]=null;F[i].value='';}
+ v[i].hidden=true;images[i].hidden=true;
+ const [id,cid,p]=bvs[i], f=document.createElement('iframe');
+ f.title=i===0?'張至順道長第一式示範':'第一次練習影片樣本';f.allow='fullscreen; encrypted-media; picture-in-picture';f.referrerPolicy='strict-origin-when-cross-origin';
+ f.src='https://player.bilibili.com/player.html?bvid='+id+'&cid='+cid+'&page='+p+'&autoplay=0&danmaku=0';
+ Q('slot'+sides[i]).append(f);iframe[i]=f;refresh();
+ if(!live.some(Boolean)){Q('dualDemo').hidden=false;Q('dualActual').hidden=true;}
+ report('原片需連網；播不出請點「開原片」。預載骨架仍可離線播放。');
+}
+sides.forEach((k,i)=>{
+ Q('online'+k).onclick=()=>demo(i);
+ F[i].onchange=()=>{const file=F[i].files?.[0];if(!file)return;close(i);endSync();
+  if(live[i])URL.revokeObjectURL(live[i]);
+  live[i]=URL.createObjectURL(file);last[i]=-1;images[i].hidden=true;v[i].hidden=false;v[i].src=live[i];v[i].load();
+  Q('dualDemo').hidden=true;Q('dualActual').hidden=false;
+  Q('poseInfo'+k).textContent='已選本機影片；可按「顯示我的骨架」。';
+  refresh();report('本機播放。真影片骨架需連網載入 MediaPipe；可在下方分析右欄影片。');
+ };
+ v[i].addEventListener('loadeddata',refresh);
+ v[i].addEventListener('error',()=>{refresh();report('本機影片無法解碼；請試 MP4。');});
+ v[i].addEventListener('ended',()=>{if(sync!==null)endSync();});
+});
+Q('playLocal').onclick=async()=>{
+ if(Q('playLocal').disabled)return; endSync();
+ v.forEach(x=>{x.muted=true;x.currentTime=0;});
+ try{
+  await Promise.all(v.map(x=>x.play()));
+  report('兩支本機影片從 0 秒一起播。須為同起點剪輯，未做自動對齊。');
+  sync=setInterval(()=>{
+   if(v.some(x=>x.paused)){endSync();return;}
+   if(v[0].currentTime>=v[1].duration-.09){endSync();return;}
+   if(v.every(x=>!x.seeking)&&Math.abs(v[0].currentTime-v[1].currentTime)>.3)v[1].currentTime=v[0].currentTime;
+  },200);
+ }catch{endSync();report('瀏覽器未能同時播放。仍可分別點兩支影片。');}
+};
+async function load(){return window.jgPoseModel();}
+function paint(i){
+ const k=sides[i],a=v[i], cv=Q('pose'+k), d=cv.getContext('2d'); 
+ if(!live[i]){d.clearRect(0,0,210,165);Q('poseInfo'+k).textContent='要看這一欄的即時骨架，請選本機影片。';return;}
+ if(a.readyState<2||a.seeking||Math.abs(a.currentTime-last[i])<.03)return;
+ last[i]=a.currentTime;d.clearRect(0,0,210,165);const p=m.detect(a).landmarks[0];
+ const ok=j=>p?.[j]&&(p[j].visibility??0)>=.55;
+ if(![11,12,23,24].every(ok)){Q('poseInfo'+k).textContent='這格看不清；不補畫。';return;}
+ const X=j=>p[j].x*a.videoWidth,Y=j=>p[j].y*a.videoHeight;
+ const x0=(X(23)+X(24))/2,y0=(Y(23)+Y(24))/2,dx=(X(11)+X(12))/2-x0,dy=(Y(11)+Y(12))/2-y0;
+ const z=29/Math.max(Math.hypot(dx,dy),6);d.strokeStyle=c[i];d.lineWidth=3;d.lineCap='round';d.beginPath();
+ for(const [j,l] of e)if(ok(j)&&ok(l)){d.moveTo(105+(X(j)-x0)*z,94+(Y(j)-y0)*z);d.lineTo(105+(X(l)-x0)*z,94+(Y(l)-y0)*z);}d.stroke();
+ Q('poseInfo'+k).textContent='本機取點｜'+a.currentTime.toFixed(2)+' 秒';
+}
+Q('drawLocal').onclick=async()=>{
+ loading=true;refresh();report('正在載入模型…');let t;
+ try{
+  m=m??await Promise.race([load(),new Promise((_,no)=>t=setTimeout(()=>no(Error('timeout')),25000))]);
+  Q('dualDemo').hidden=true;Q('dualActual').hidden=false;last.fill(-1);sides.forEach((_,i)=>paint(i));
+  if(cv===null)cv=setInterval(()=>{if(document.hidden||!live.some(Boolean))return;try{sides.forEach((_,i)=>paint(i));}catch{clearInterval(cv);cv=null;report('影片可繼續播放，但這支裝置目前無法畫骨架。');}},170);
+  report('本機骨架跟著各支影片更新；未用模擬數據取代。');
+ }catch{report('模型未載入成功，影片仍可播放。未產生本機骨架。');}
+ finally{clearTimeout(t);loading=false;refresh();}
+};
+})();
+</script><script>(function(){
+const lessonNames=['雙手插頂利三焦','手足前後固腎腰','調理脾膚需單舉','左肝右肺如射雕','回頭望足去心疾','五勞七傷往後瞧','鳳凰展翅周身力','兩足頓頓飲嗜消'];
+const tabs=[...document.querySelectorAll('#lessonTabs button')], one=document.getElementById('firstLesson'), second=document.getElementById('secondLesson'), third=document.getElementById('thirdLesson'), fourth=document.getElementById('fourthLesson'), fifth=document.getElementById('fifthLesson'), sixth=document.getElementById('sixthLesson'), seventh=document.getElementById('seventhLesson'), eighth=document.getElementById('eighthLesson'), coming=document.getElementById('laterLesson'), frame=document.getElementById('laterPlayer');
+let selectedLesson=0;
+const info=(id)=>document.getElementById(id);
+function selectLesson(i,focus=false){
+ if(selectedLesson===7&&i!==7){eighth.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('eighth-form-hidden'));}
+ if(selectedLesson===6&&i!==6){seventh.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('seventh-form-hidden'));}
+ if(selectedLesson===5&&i!==5){sixth.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('sixth-form-hidden'));}
+ if(selectedLesson===4&&i!==4){fifth.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('fifth-form-hidden'));}
+ if(selectedLesson===3&&i!==3){fourth.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('fourth-form-hidden'));}
+ if(selectedLesson===2&&i!==2){third.querySelectorAll('video').forEach(v=>v.pause());document.dispatchEvent(new Event('third-form-hidden'));}
+ if(selectedLesson===1&&i!==1)second.querySelectorAll('video').forEach(v=>v.pause());
+ if(selectedLesson===0&&i!==0){one.querySelectorAll('video').forEach(v=>v.pause());one.querySelectorAll('iframe').forEach(v=>v.removeAttribute('src'));}
+ if(i!==selectedLesson)frame.replaceChildren();
+ selectedLesson=i;
+ tabs.forEach((t,j)=>{t.setAttribute('aria-selected',String(i===j));t.tabIndex=i===j?0:-1;});
+ one.hidden=i!==0;second.hidden=i!==1;third.hidden=i!==2;fourth.hidden=i!==3;fifth.hidden=i!==4;sixth.hidden=i!==5;seventh.hidden=i!==6;eighth.hidden=i!==7;coming.hidden=true;if(i===7)document.dispatchEvent(new Event('eighth-form-shown'));if(i===6)document.dispatchEvent(new Event('seventh-form-shown'));if(i===5)document.dispatchEvent(new Event('sixth-form-shown'));if(i===4)document.dispatchEvent(new Event('fifth-form-shown'));if(i===3)document.dispatchEvent(new Event('fourth-form-shown'));if(i===2)document.dispatchEvent(new Event('third-form-shown'));if(i===1)document.dispatchEvent(new Event('second-form-shown'));
+ coming.setAttribute('aria-labelledby','lesson'+(i+1));
+ if(i>0){info('laterTitle').textContent='第 '+(i+1)+' 式｜'+lessonNames[i];info('laterLink').href='https://www.bilibili.com/video/BV1eF411e7kH/?p='+(i+2);}
+ if(focus)tabs[i].focus();
+}
+tabs.forEach((t,i)=>{
+ t.onclick=()=>selectLesson(i);
+ t.onkeydown=e=>{
+  let to=e.key==='ArrowRight'?(i+1)%8:e.key==='ArrowLeft'?(i+7)%8:e.key==='Home'?0:e.key==='End'?7:null;
+  if(to!==null){e.preventDefault();selectLesson(to,true);}
+ };
+});
+info('openLaterPlayer').onclick=()=>{
+ if(selectedLesson<5)return;
+ const d=[430555273,430539778,430539940,430539975,430540030,430539835,430539873,430539755];
+ const f=document.createElement('iframe');f.title=lessonNames[selectedLesson];
+ f.src='https://player.bilibili.com/player.html?bvid=BV1eF411e7kH&cid='+d[selectedLesson]+'&page='+(selectedLesson+2)+'&autoplay=0&danmaku=0';
+ f.allow='fullscreen; encrypted-media; picture-in-picture';frame.replaceChildren(f);
+};
+selectLesson(0);
+
+})();</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('secondLesson'), cards=q('secondCards'), final=q('secondResult'), inputs=['secondRefFile','secondFirstFile','secondWholeFile'].map(q), videos=['secondRefVideo','secondFirstVideo','secondWholeVideo'].map(q);
+const play=q('secondPlay'), status=q('secondStatus'), report=q('secondScore'), whole=q('secondWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['前步準備','兩手前伸','兩手回帶','回到起勢'];
+const stages=[
+ [[85,34],[85,50],[85,62],[74,74],[76,96],[95,73],[94,94],[85,108],[57,129],[41,164],[107,131],[121,164]],
+ [[95,37],[93,53],[91,64],[108,70],[131,77],[105,76],[128,83],[85,110],[58,136],[41,166],[107,135],[122,167]],
+ [[99,39],[96,55],[93,67],[81,78],[66,100],[78,82],[64,105],[85,111],[56,135],[41,166],[107,136],[122,167]],
+ [[84,34],[84,50],[84,62],[70,76],[76,95],[96,74],[90,94],[84,107],[72,136],[69,166],[95,136],[98,166]]
+];
+const defs=[
+ ['前後腳位置','回看「前步準備」：先讓兩腳同時入鏡，才能辨認前後位置。',0],
+ ['雙腕前伸路徑','回看「雙手前伸」：比較手腕有沒有沿同一階段向前移動。',1],
+ ['回帶與收勢順序','回看「兩手回帶」到「回到起勢」：確認鏡頭沒有提早截斷。',2]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase], before=base.map(([x,y],j)=>[x+(phase<3&&j===9?17:0),y+(phase===1&&j===6?15:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], expr=[base,before,base];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('secondPair'+j).innerHTML=inner;
+  q('secondTriple'+j).innerHTML=inner;
+ }
+ q('secondPhaseText').textContent=phases[phase];
+ q('secondFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('secondStep'+i), tag=q('secondTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('secondGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('secondLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('secondReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('secondPause').onclick=stop;
+q('secondFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('secondStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('secondReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第二式沒有對影片評分。';
+});});
+document.addEventListener('second-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('thirdLesson'), cards=q('thirdCards'), final=q('thirdResult'), inputs=['thirdRefFile','thirdFirstFile','thirdWholeFile'].map(q), videos=['thirdRefVideo','thirdFirstVideo','thirdWholeVideo'].map(q);
+const play=q('thirdPlay'), status=q('thirdStatus'), report=q('thirdScore'), whole=q('thirdWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','左舉右按','回收換邊','右舉左按','回收'];
+const rest=[[90,43],[90,58],[90,69],[71,85],[82,103],[109,85],[98,103],[90,109],[73,136],[69,166],[107,136],[111,166]];
+const left=[[88,43],[89,58],[90,69],[72,46],[72,18],[111,90],[118,117],[91,109],[66,135],[58,166],[111,137],[124,166]];
+const right=left.map(([x,y],j)=>{const mirror=[0,1,2,5,6,3,4,7,10,11,8,9];return [180-left[mirror[j]][0],left[mirror[j]][1]];});
+const stages=[rest,left,rest,right,rest];
+const defs=[
+ ['上下手方向','回看左舉右按，比對一手上舉、一手下按是否同時出現。',1],
+ ['換邊前的回收','比對換邊前，雙腕是否回到身前。',2],
+ ['另一側舉按幅度','回看右舉左按，比對兩手的高低與方向。',3]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase], before=base.map(([x,y],j)=>[x+(phase===2&&j===6?24:0),y+(phase===1&&j===6?-28:phase===3&&j===6?27:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], after=base.map(([x,y],j)=>[x+(phase===2&&j===6?4:0),y+(phase===1&&j===6?-3:phase===3&&j===6?4:0)]), expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('thirdPair'+j).innerHTML=inner;
+  q('thirdTriple'+j).innerHTML=inner;
+ }
+ q('thirdPhaseText').textContent=phases[phase];
+ q('thirdFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('thirdStep'+i), tag=q('thirdTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('thirdGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('thirdLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('thirdReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('thirdPause').onclick=stop;
+q('thirdFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('thirdStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('thirdReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第三式沒有對影片評分。';
+});});
+document.addEventListener('third-form-hidden',stop);
+document.addEventListener('third-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('fourthLesson'), cards=q('fourthCards'), final=q('fourthResult'), inputs=['fourthRefFile','fourthFirstFile','fourthWholeFile'].map(q), videos=['fourthRefVideo','fourthFirstVideo','fourthWholeVideo'].map(q);
+const play=q('fourthPlay'), status=q('fourthStatus'), report=q('fourthScore'), whole=q('fourthWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','一側弧形推出','回收換邊','另一側弧形推出','回收'];
+const rest=[[90,45],[90,59],[90,73],[70,88],[85,98],[110,88],[95,98],[90,109],[69,137],[62,165],[111,137],[118,165]];
+const side=[[106,50],[104,65],[98,76],[78,90],[98,103],[131,72],[154,66],[101,111],[78,136],[57,166],[120,145],[129,166]];
+const mirror=[0,1,2,5,6,3,4,7,10,11,8,9];
+const inverse=side.map((_,j)=>[180-side[mirror[j]][0],side[mirror[j]][1]]);
+const stages=[rest,side,rest,inverse,rest];
+const defs=[
+ ['側推手腕高度','回看第一側：對照側推手腕與肩部在示意圖中的高度。',1],
+ ['換邊前的回收','比對換邊前，雙腕是否回到身前。',2],
+ ['另一側側推方向','回看另一側：對照側推是否先回收再換向。',3]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase], before=base.map(([x,y],j)=>[x+(phase===2&&j===6?24:phase===3&&j===4?19:0),y+(phase===1&&j===6?26:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], after=base.map(([x,y],j)=>[x+(phase===2&&j===6?4:phase===3&&j===4?3:0),y+(phase===1&&j===6?4:0)]), expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('fourthPair'+j).innerHTML=inner;
+  q('fourthTriple'+j).innerHTML=inner;
+ }
+ q('fourthPhaseText').textContent=phases[phase];
+ q('fourthFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('fourthStep'+i), tag=q('fourthTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('fourthGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('fourthLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('fourthReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('fourthPause').onclick=stop;
+q('fourthFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('fourthStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('fourthReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第四式沒有對影片評分。';
+});});
+document.addEventListener('fourth-form-hidden',stop);
+document.addEventListener('fourth-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('fifthLesson'), cards=q('fifthCards'), final=q('fifthResult'), inputs=['fifthRefFile','fifthFirstFile','fifthWholeFile'].map(q), videos=['fifthRefVideo','fifthFirstVideo','fifthWholeVideo'].map(q);
+const play=q('fifthPlay'), status=q('fifthStatus'), report=q('fifthScore'), whole=q('fifthWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','一側斜伸、回頭示意','收手回正','換側斜伸、回頭示意','回正'];
+const rest=[[90,45],[90,59],[90,73],[70,88],[85,98],[110,88],[95,98],[90,109],[69,137],[62,165],[111,137],[118,165]];
+const reset=rest.map(([x,y],i)=>[x+(i<8?6:0),y]);
+const side=[[97,50],[103,65],[108,78],[78,102],[58,127],[133,56],[155,32],[91,113],[68,136],[48,166],[114,141],[137,166]];
+const mirror=[0,1,2,5,6,3,4,7,10,11,8,9];
+const inverse=side.map((_,j)=>[180-side[mirror[j]][0],side[mirror[j]][1]]);
+const stages=[rest,side,reset,inverse,rest];
+const defs=[
+ ['雙臂斜向分開','比對兩腕是否呈一高一低；不以伸得更遠或轉得更多為目標。',1],
+ ['肩髖回到起始位置','對照起始與收手畫面，檢查肩髖是否先回到原來的朝向。',2],
+ ['換側時的手臂方向','檢查換側後雙臂高低方向是否與前一側相反；遮擋時不能判定。',3]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase], before=base.map(([x,y],j)=>[x+(phase===2&&j<8?24:phase===3&&j===4?19:0),y- (phase===3&&j===6?63:0)+(phase===1&&j===6?70:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], after=base.map(([x,y],j)=>[x+(phase===2&&j<8?4:phase===3&&j===4?3:0),y+(phase===1&&j===6?4:0)]), expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('fifthPair'+j).innerHTML=inner;
+  q('fifthTriple'+j).innerHTML=inner;
+ }
+ q('fifthPhaseText').textContent=phases[phase];
+ q('fifthFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('fifthStep'+i), tag=q('fifthTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('fifthGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('fifthLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('fifthReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('fifthPause').onclick=stop;
+q('fifthFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('fifthStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('fifthReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第五式沒有對影片評分。';
+});});
+document.addEventListener('fifth-form-hidden',stop);
+document.addEventListener('fifth-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('sixthLesson'), cards=q('sixthCards'), final=q('sixthResult'), inputs=['sixthRefFile','sixthFirstFile','sixthWholeFile'].map(q), videos=['sixthRefVideo','sixthFirstVideo','sixthWholeVideo'].map(q);
+const play=q('sixthPlay'), status=q('sixthStatus'), report=q('sixthScore'), whole=q('sixthWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','雙手下按','一側轉身','回正','另一側轉身','回正收勢'];
+const rest=[[90,45],[90,59],[90,73],[72,76],[86,54],[108,76],[94,54],[90,109],[69,137],[62,165],[111,137],[118,165]];
+const down=rest.map(([x,y],j)=>[x,j===4||j===6?103:j===3||j===5?91:y]);
+const turn=down.map(([x,y],j)=>[j<7?107+(x-90)*0.62:x,y]);
+const opposite=turn.map(([x,y],j)=>[j<7?180-x:x,y]);
+const stages=[rest,down,turn,down,opposite,down];
+const defs=[
+ ['雙手由上向下','對照準備和下按兩個畫面，確認雙手位置由上移到身前；不判手指交疊或力度。',1],
+ ['轉身時雙足位置','比對同一鏡位的腳部位置，觀察轉身時是否出現踏步；腳被遮擋就不能判定。',2],
+ ['先回正再換側','先看到上身回到起始朝向，再看另一側轉身；不以轉得更遠為目標。',3]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase];
+ const before=base.map(([x,y],j)=>[x+(phase===2&&j===9?19:phase===3&&j<7?15:0),y-(phase===1&&(j===4||j===6)?35:0)]);
+ const after=base.map(([x,y],j)=>[x+(phase===3&&j<7?3:0),y-(phase===1&&(j===4||j===6)?4:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('sixthPair'+j).innerHTML=inner;
+  q('sixthTriple'+j).innerHTML=inner;
+ }
+ q('sixthPhaseText').textContent=phases[phase];
+ q('sixthFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('sixthStep'+i), tag=q('sixthTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('sixthGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('sixthLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('sixthReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('sixthPause').onclick=stop;
+q('sixthFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('sixthStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('sixthReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第六式沒有對影片評分。';
+});});
+document.addEventListener('sixth-form-hidden',stop);
+document.addEventListener('sixth-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('seventhLesson'), cards=q('seventhCards'), final=q('seventhResult'), inputs=['seventhRefFile','seventhFirstFile','seventhWholeFile'].map(q), videos=['seventhRefVideo','seventhFirstVideo','seventhWholeVideo'].map(q);
+const play=q('seventhPlay'), status=q('seventhStatus'), report=q('seventhScore'), whole=q('seventhWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','環轉上段','一側斜展','回收銜接','另一側斜展','收勢'];
+const rest=[[90,45],[90,59],[90,73],[72,76],[84,90],[108,76],[96,90],[90,109],[69,137],[62,165],[111,137],[118,165]];
+const up=rest.map(([x,y],j)=>[x+(j===4?-12:j===6?12:0),j===4||j===6?25:j===3||j===5?42:y]);
+const side=[[76,60],[81,71],[86,84],[68,108],[48,132],[108,64],[126,37],[96,113],[69,137],[62,165],[111,137],[118,165]];
+const mirror=[0,1,2,5,6,3,4,7,10,11,8,9];
+const other=side.map((_,j)=>[180-side[mirror[j]][0],side[mirror[j]][1]]);
+const stages=[rest,up,side,rest,other,rest];
+const defs=[
+ ['雙臂上移','比較準備與環轉上段的雙腕高度；只觀察外形，這個骨架不重現完整繞圈。',1],
+ ['雙臂一高一低','辨認一側斜展時兩個手腕的高低差；不以伸得更遠或接近腳為目標。',2],
+ ['換側時高低反轉','比對換側前後哪一手較高；手腕出框或遮擋時不判定。',4]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase];
+ const before=base.map(([x,y],j)=>[x,y+(phase===1&&j===4?32:phase===2&&j===6?47:phase===4&&j===4?45:0)]);
+ const after=base.map(([x,y],j)=>[x,y+(phase===1&&j===4?5:phase===2&&j===6?4:phase===4&&j===4?5:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('seventhPair'+j).innerHTML=inner;
+  q('seventhTriple'+j).innerHTML=inner;
+ }
+ q('seventhPhaseText').textContent=phases[phase];
+ q('seventhFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('seventhStep'+i), tag=q('seventhTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('seventhGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('seventhLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('seventhReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('seventhPause').onclick=stop;
+q('seventhFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('seventhStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('seventhReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第七式沒有對影片評分。';
+});});
+document.addEventListener('seventh-form-hidden',stop);
+document.addEventListener('seventh-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+const q=id=>document.getElementById(id);
+const section=q('eighthLesson'), cards=q('eighthCards'), final=q('eighthResult'), inputs=['eighthRefFile','eighthFirstFile','eighthWholeFile'].map(q), videos=['eighthRefVideo','eighthFirstVideo','eighthWholeVideo'].map(q);
+const play=q('eighthPlay'), status=q('eighthStatus'), report=q('eighthScore'), whole=q('eighthWholeDemo');
+const nodes=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[2,7],[7,8],[8,9],[7,10],[10,11]];
+const phases=['準備','雙手下移','腳跟抬起','腳跟回落','結束'];
+const rest=[[90,38],[90,52],[90,68],[68,76],[84,51],[112,76],[96,51],[90,105],[80,135],[76,168],[100,135],[104,168]];
+const down=rest.map(([x,y],i)=>[x,i===4||i===6?99:y]);
+const rise=down.map(([x,y],i)=>[x,y-(i===9||i===11?7:9)]);
+const stages=[rest,down,rise,down,down];
+const defs=[
+ ['雙手下移','比對準備與下移階段的手腕相對高度；不推測手指交疊或力度。',1],
+ ['腳跟抬起','看得到腳部時，對照腳跟與地面的相對高度；腳部出框就不判定。',2],
+ ['腳跟回落','比較抬跟及落跟畫面的腳跟位置；不以撞擊聲、力量或健康效果評分。',3]
+];
+const tags=['示範圖解','第一次樣本','第二次樣本'];
+let sim=false,active=0, done=false, firstRetry=false, trial=-1, phase=0, timer=null, urls=[];
+const svg=(points,color,i)=>'<svg viewBox="0 0 180 183" role="img" aria-label="'+tags[i]+'"><path d="M20 168 H159" stroke="#bdc9bc" stroke-dasharray="4 4"/><g stroke="'+color+'" stroke-width="3" stroke-linecap="round">'+nodes.map(([a,b])=>'<line x1="'+points[a][0]+'" y1="'+points[a][1]+'" x2="'+points[b][0]+'" y2="'+points[b][1]+'"/>').join('')+'</g>'+points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3" fill="'+color+'"/>').join('')+'</svg>';
+function draw(){
+ const base=stages[phase];
+ const before=base.map(([x,y],j)=>[x,y+(phase===1&&(j===4||j===6)?-26:phase===2&&(j===9||j===11)?6:phase===3&&(j===9||j===11)?-7:0)]);
+ const after=base.map(([x,y],j)=>[x,y+(phase===1&&(j===4||j===6)?-4:phase===2&&(j===9||j===11)?2:phase===3&&(j===9||j===11)?-2:0)]);
+ const cols=['#075e53','#375ca0','#982e22'], expr=[base,before,after];
+ for(let j=0;j<3;j++){
+  const inner=svg(expr[j],cols[j],j);
+  if(j<2)q('eighthPair'+j).innerHTML=inner;
+  q('eighthTriple'+j).innerHTML=inner;
+ }
+ q('eighthPhaseText').textContent=phases[phase];
+ q('eighthFinalPhase').textContent=phases[phase];
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+function animate(){
+ stop();phase=0;draw();
+ timer=setInterval(()=>{if(section.hidden){stop();return;}phase=(phase+1)%stages.length;draw();},950);
+}
+function setPhase(n){stop();phase=n;draw();}
+function render(){
+ defs.forEach(([name,guide,p],i)=>{
+  const b=q('eighthStep'+i), tag=q('eighthTag'+i);
+  b.disabled=!sim||i!==active||done;
+  tag.textContent=i<active?'已達標（模擬）':i===trial?'有改善，仍待改進（模擬）':i===active&&sim?'本輪要改':'待複驗';
+ });
+ whole.disabled=!sim||active!==3||done;
+ final.hidden=!done;
+ q('eighthGate').textContent=sim?active+'／3 項達標（模擬）':'先載入流程示範；本機影片目前僅供回看。';
+}
+q('eighthLoad').onclick=()=>{sim=true;active=0;done=false;trial=-1;firstRetry=false;status.textContent='示範流程已載入。這是合成骨架和狀態，不是在分析你的影片。';animate();render();};
+q('eighthReset').onclick=()=>{sim=false;active=0;done=false;trial=-1;firstRetry=false;stop();phase=0;status.textContent='流程已重設。';draw();render();};
+play.onclick=animate;q('eighthPause').onclick=stop;
+q('eighthFullPlay').onclick=animate;
+defs.forEach(([,guide,p],i)=>{
+ q('eighthStep'+i).onclick=()=>{
+ if(!sim||i!==active||done)return;
+ setPhase(p);
+ if(i===0&&!firstRetry){firstRetry=true;trial=i;status.textContent='第 1 項有改善，仍待改進；請再次載入示範。';}
+ else{trial=-1;active++;status.textContent=active<3?'本項達標（模擬）。下一項已解鎖。':'三項通過（模擬）。請載入最後驗收示範。';}
+ render();
+ };
+ q('eighthReview'+i).onclick=()=>{setPhase(p);status.textContent='回看階段：'+phases[p]+'。'+guide;};
+});
+whole.onclick=()=>{
+ if(!sim||active!==3||done)return;
+ done=true;report.textContent='3／3 項通過（模擬）';status.textContent='完整樣本已載入（模擬）。';render();animate();final.scrollIntoView?.({block:'nearest'});
+};
+inputs.forEach((f,i)=>{f.addEventListener('change',()=>{
+ const file=f.files?.[0];if(!file)return;
+ if(urls[i])URL.revokeObjectURL(urls[i]);
+ urls[i]=URL.createObjectURL(file);
+ videos[i].src=urls[i];videos[i].hidden=false;videos[i].load();
+ status.textContent='本機影片已選取，只供自行回看。第八式沒有對影片評分。';
+});});
+document.addEventListener('eighth-form-hidden',stop);
+document.addEventListener('eighth-form-shown',()=>{if(!timer)draw();});
+draw();render();
+})();
+</script><script>(()=>{
+'use strict';
+const characters={"斜":"斜","臂":"臂","髖":"髋","療":"疗","攝":"摄","則":"则","轉":"转","個":"个","緩":"缓", "側":"侧","較":"较", "換":"换","邊":"边","現":"现","較":"较","與":"与","並": "并", "來": "来", "個": "个", "側": "侧", "傳": "传", "傷": "伤", "兩": "两", "別": "别", "剛": "刚", "動": "动", "勞": "劳", "參": "参", "啟": "启", "單": "单", "執": "执", "對": "对", "張": "张", "後": "后", "從": "从", "態": "态", "換": "换", "擇": "择", "據": "据", "擬": "拟", "數": "数", "時": "时", "會": "会", "標": "标", "樣": "样", "機": "机", "欄": "栏", "沒": "没", "測": "测", "瀏": "浏", "為": "为", "無": "无", "狀": "状", "產": "产", "畫": "画", "碼": "码", "範": "范", "組": "组", "網": "网", "線": "线", "練": "练", "繼": "继", "續": "续", "習": "习", "腎": "肾", "腳": "脚", "膚": "肤", "與": "与", "舉": "举", "補": "补", "裝": "装", "複": "复", "覽": "览", "評": "评", "試": "试", "調": "调", "請": "请", "載": "载", "輯": "辑", "這": "这", "連": "连", "進": "进", "過": "过", "達": "达", "選": "选", "鍵": "键", "鎖": "锁", "長": "长", "開": "开", "關": "关", "雙": "双", "離": "离", "頁": "页", "頂": "顶", "項": "项", "順": "顺", "須": "须", "預": "预", "頓": "顿", "頭": "头", "顯": "显", "飲": "饮", "驗": "验", "鳳": "凤", "點": "点", "齊": "齐", "準": "准", "錯": "错", "誤": "误", "軌": "轨", "跡": "迹", "掃": "扫", "觀": "观", "顆": "颗", "讓": "让", "擷": "撷", "還": "还", "認": "认", "獨": "独", "臨": "临", "藝": "艺", "簡": "简", "輪": "轮", "暫": "暂", "停": "停", "圖": "图", "帶": "带", "勢": "势", "階": "阶", "錄": "录", "備": "备", "僅": "仅", "鏡": "镜", "讀": "读", "確": "确", "實": "实", "變": "变", "結": "结", "檔": "档", "閱": "阅", "應": "应", "內": "内", "處": "处", "鐘": "钟", "樂": "乐", "氣": "气", "設": "设", "術": "术", "顧": "顾"}, phrases={'影片':'视频','練習影片':'练习视频','載入':'加载','原片預覽':'原片预览','選檔':'选择文件','靜音':'静音','整式':'整式','視窗':'窗口','看不清':'看不清'};
+Object.assign(characters,{"鳳":"凤","轉":"转","環":"环","腕":"腕","繞":"绕","銜":"衔","勢":"势","陣":"阵","擋":"挡","練":"练","際":"际","較":"较","觀":"观","異":"异"});
+Object.assign(characters,{"頓":"顿","飲":"饮","舉":"举","擊":"击","聲":"声","響":"响","斷":"断","較":"较","離":"离","腳":"脚","兩":"两"});
+Object.assign(characters,{"預":"预","備":"备","準":"准","編":"编","號":"号","與":"与","這":"这","參":"参","獨":"独","結":"结","雙":"双","數":"数","對":"对","複":"复","驗":"验","後":"后","計":"计","開":"开","攝":"摄","動":"动","靜":"静","體":"体","擇":"择","間":"间","暫":"暂"});
+Object.assign(characters,{"製":"制","離":"离","靜":"静","頸":"颈","腳":"脚","視":"视","擬":"拟","垂":"垂","網":"网","絡":"络","進":"进","動":"动","階":"阶","圖":"图","錄":"录","勁":"劲","線":"线","開":"开","足":"足","體":"体","單":"单","併":"并","並":"并","對":"对","暫":"暂","讀":"读","載":"载","實":"实","來":"来"});const pairs=Object.keys(phrases).sort((a,b)=>b.length-a.length);
+const bucket=new WeakMap(), attrs=new WeakMap();
+const props=['aria-label','alt','title','placeholder'];
+const b1=document.getElementById('langTraditional'), b2=document.getElementById('langSimple');
+let locale='zh-Hant';
+function simplify(s){
+ if(!/[\u3400-\u9fff]/.test(s))return s;
+ for(const k of pairs)if(s.includes(k))s=s.split(k).join(phrases[k]);
+ return Array.from(s,c=>characters[c]??c).join('');
+}
+function syncValue(cur,old){
+ const original=old&&cur===old.rendered?old.original:cur;
+ return {original,rendered:locale==='zh-Hans'?simplify(original):original};
+}
+const excluded='script,style,[data-i18n-skip]';
+function text(n){
+ if(n.parentElement?.closest(excluded))return;
+ const cur=n.nodeValue;if(!cur)return;
+ const state=syncValue(cur,bucket.get(n));bucket.set(n,state);
+ if(cur!==state.rendered)n.nodeValue=state.rendered;
+}
+function localizeAttrs(el){
+ if(el.closest(excluded))return;
+ const states=attrs.get(el)??new Map();attrs.set(el,states);
+ for(const k of props){
+  const v=el.getAttribute(k);
+  if(v===null){states.delete(k);continue;}
+  const a=syncValue(v,states.get(k));states.set(k,a);
+  if(v!==a.rendered)el.setAttribute(k,a.rendered);
+ }
+}
+function tree(root){
+ if(root.nodeType===Node.TEXT_NODE){text(root);return;}
+ if(root.nodeType!==Node.ELEMENT_NODE||root.closest(excluded))return;
+ localizeAttrs(root);
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+  acceptNode(n){return n.nodeType===Node.ELEMENT_NODE&&n.matches(excluded)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}
+ });
+ for(let n=walker.nextNode();n;n=walker.nextNode())n.nodeType===Node.TEXT_NODE?text(n):localizeAttrs(n);
+}
+function pick(next,save=true){
+ locale=next;document.documentElement.lang=locale;
+ b2.textContent=locale==='zh-Hans'?'简':'簡';
+ b1.setAttribute('aria-pressed',String(locale==='zh-Hant'));b2.setAttribute('aria-pressed',String(locale==='zh-Hans'));
+ tree(document.body);tree(document.querySelector('title'));
+ if(save)try{localStorage.setItem('jingang-display-lang',locale);}catch{}
+}
+b1.onclick=()=>pick('zh-Hant');b2.onclick=()=>pick('zh-Hans');
+let prior;try{prior=localStorage.getItem('jingang-display-lang');}catch{}
+pick(prior==='zh-Hans'?'zh-Hans':'zh-Hant',false);
+const observer=new MutationObserver(records=>{
+ for(const r of records){
+  if(r.type==='characterData')text(r.target);
+  else if(r.type==='attributes')localizeAttrs(r.target);
+  else for(const n of r.addedNodes)tree(n);
+ }
+});
+observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:props});
+})();
+</script><script>(()=>{'use strict';
+const frames=[
+{key:'opening',page:1,cid:430540372,stages:[
+{a:[112,115,110,158,188,115,190,158,140,160],t:'1｜並足直立、雙手自然垂放'},
+{a:[110,115,107,158,190,115,193,158,112,188],t:'2｜左足開立、雙臂伸直'},
+{a:[111,116,136,120,189,116,164,144,112,188],t:'3｜雙手提至腰腹、上下相對'}]},
+{key:'closing',page:10,stages:[
+{a:[113,119,142,130,187,119,158,130,112,188],t:'1｜雙手在腹前相靠'},
+{a:[112,112,144,78,188,112,156,78,112,188],t:'2｜雙手沿中線上提至頸下'},
+{a:[104,106,112,134,196,106,188,134,112,188],t:'3｜兩手分向左右，沿體側下落'},
+{a:[112,115,110,158,188,115,190,158,112,188],t:'4｜雙手下垂，安靜站立'}]}
+];
+for(const d of frames){
+const root=document.getElementById(d.key+'Demo'), q=x=>root.querySelector(x), range=q('.seek'),max=(d.stages.length-1)*100;range.max=max;
+let pos=0,handle=null,last=0,phase=-1;
+function render(){
+  const i=Math.min(d.stages.length-1,Math.floor(pos/100)),a=d.stages[i].a,b=d.stages[Math.min(i+1,d.stages.length-1)].a,frac=(pos%100)/100;
+  const v=a.map((x,k)=>x+(b[k]-x)*frac);
+  q('.leftArm').setAttribute('d','M120 70 L'+v[0]+' '+v[1]+' L'+v[2]+' '+v[3]);
+  q('.rightArm').setAttribute('d','M180 70 L'+v[4]+' '+v[5]+' L'+v[6]+' '+v[7]);
+  q('.legs').setAttribute('d','M131 149 L'+(131+v[6+2])/2+' 190 L'+v[8]+' 224 M169 149 L'+(169+v[9])/2+' 190 L'+v[9]+' 224');
+  range.value=Math.round(pos);if(i!==phase){phase=i;q('.phase').textContent=d.stages[i].t;}
+}
+function pause(){if(handle!==null)cancelAnimationFrame(handle);handle=null;}
+function tick(t){pos=Math.min(max,pos+(last?Math.min(100,t-last):0)/24);last=t;render();handle=pos<max?requestAnimationFrame(tick):null;}
+function play(){pause();if(pos>=max)pos=0;last=0;handle=requestAnimationFrame(tick);}
+q('.play').onclick=play;q('.pause').onclick=pause;q('.reset').onclick=()=>{pos=0;render();play();};range.oninput=()=>{pause();pos=+range.value;render();};
+q('.embed').onclick=()=>{const f=document.createElement('iframe');f.title=d.key==='opening'?'預備式原片':'收功式原片';f.src='https://player.bilibili.com/player.html?bvid=BV1eF411e7kH&page='+d.page+(d.cid?'&cid='+d.cid:'')+'&autoplay=0&danmaku=0';f.allow='fullscreen; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.style.cssText='width:100%;aspect-ratio:16/9;border:0';q('.embedslot').replaceChildren(f);};
+render();}
+})();</script></body></html>
